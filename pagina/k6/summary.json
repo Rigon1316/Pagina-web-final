@@ -1,0 +1,407 @@
+{
+  "metrics": {
+    "http_req_connecting": {
+      "values": {
+        "p(95)": 0,
+        "avg": 0.005315388522092431,
+        "min": 0,
+        "med": 0,
+        "max": 2.0264,
+        "p(90)": 0
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "juegos_latency": {
+      "type": "trend",
+      "contains": "default",
+      "values": {
+        "avg": 9.239143016759764,
+        "min": 2.6225,
+        "med": 7.774,
+        "max": 61.1971,
+        "p(90)": 14.34744,
+        "p(95)": 17.37146999999999
+      }
+    },
+    "reviews_latency": {
+      "type": "trend",
+      "contains": "default",
+      "values": {
+        "p(95)": 5.039489999999996,
+        "avg": 2.671301899441342,
+        "min": 0.5045,
+        "med": 2.3071,
+        "max": 18.0359,
+        "p(90)": 4.13452
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 17545481,
+        "rate": 82441.28916008234
+      }
+    },
+    "http_req_duration": {
+      "thresholds": {
+        "p(95)<500": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 5.80976,
+        "p(95)": 7.990179999999995,
+        "avg": 2.9332457389537843,
+        "min": 0,
+        "med": 2.1464,
+        "max": 68.067
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 1,
+        "min": 0,
+        "max": 20
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 20,
+        "min": 20,
+        "max": 20
+      }
+    },
+    "errors": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 0,
+        "fails": 0,
+        "rate": 0
+      },
+      "thresholds": {
+        "rate<0.1": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 0.6752,
+        "p(95)": 1.0190799999999998,
+        "avg": 0.2130086033519547,
+        "min": 0,
+        "med": 0,
+        "max": 9.6254
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 67.043,
+        "p(90)": 5.447920000000001,
+        "p(95)": 7.602979999999997,
+        "avg": 2.704505525647542,
+        "min": 0,
+        "med": 2.0254
+      }
+    },
+    "usuarios_latency": {
+      "type": "trend",
+      "contains": "default",
+      "values": {
+        "avg": 2.456044469273741,
+        "min": 0.5032,
+        "med": 2.1911,
+        "max": 11.8011,
+        "p(90)": 3.67858,
+        "p(95)": 4.98184999999999
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 68.067,
+        "p(90)": 5.80976,
+        "p(95)": 7.990179999999995,
+        "avg": 2.9332457389537843,
+        "min": 0,
+        "med": 2.1464
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 1.7091,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.015731609954291525
+      }
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 509.11821385474843,
+        "min": 502.2055,
+        "med": 508.0327,
+        "max": 594.594,
+        "p(90)": 515.53797,
+        "p(95)": 518.817605
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 9845,
+        "rate": 46.258890923595125
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 2.0264,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.010638913153885219,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "data_sent": {
+      "values": {
+        "count": 1133965,
+        "rate": 5328.183163654093
+      },
+      "type": "counter",
+      "contains": "data"
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 9845
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "checks": {
+      "values": {
+        "passes": 12530,
+        "fails": 0,
+        "rate": 1
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 3036.881427374299,
+        "min": 3020.4143,
+        "med": 3033.8163,
+        "max": 3171.6419,
+        "p(90)": 3049.28296,
+        "p(95)": 3056.0365
+      }
+    },
+    "iterations": {
+      "contains": "default",
+      "values": {
+        "count": 895,
+        "rate": 4.205353720326829
+      },
+      "type": "counter"
+    }
+  },
+  "root_group": {
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "path": "::API de Juegos",
+        "id": "648bb9e070b8bdebaf4a38366172aae3",
+        "groups": [],
+        "checks": [
+            {
+              "id": "3913b3b79fd9104f6263dea0d5c2d64b",
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/juegos - status 200",
+              "path": "::API de Juegos::GET /api/juegos - status 200"
+            },
+            {
+              "name": "GET /api/juegos - es array",
+              "path": "::API de Juegos::GET /api/juegos - es array",
+              "id": "fd6ec4c9a4b3da9656b23652194b9d37",
+              "passes": 895,
+              "fails": 0
+            },
+            {
+              "name": "GET /api/juegos/1 - status 200 o 404",
+              "path": "::API de Juegos::GET /api/juegos/1 - status 200 o 404",
+              "id": "e104bb55a29ec3b1629b5df82ca55820",
+              "passes": 895,
+              "fails": 0
+            }
+          ],
+        "name": "API de Juegos"
+      },
+      {
+        "name": "API de Usuarios",
+        "path": "::API de Usuarios",
+        "id": "acff867d99ba0bf15b38d6671d5ed9d1",
+        "groups": [],
+        "checks": [
+            {
+              "path": "::API de Usuarios::GET /api/usuarios - status 200",
+              "id": "1c394c5fa9420e269de1747d90721bde",
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/usuarios - status 200"
+            },
+            {
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/usuarios - es array",
+              "path": "::API de Usuarios::GET /api/usuarios - es array",
+              "id": "e32e6b2a7018db56fad53a2ddc80a8d0"
+            },
+            {
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/usuarios/1 - status 200 o 404",
+              "path": "::API de Usuarios::GET /api/usuarios/1 - status 200 o 404",
+              "id": "7738469387fff6007fa96f92cd39ea51"
+            }
+          ]
+      },
+      {
+        "name": "API de Reviews",
+        "path": "::API de Reviews",
+        "id": "5297277e7aec8bc57ddd383f0ee35317",
+        "groups": [],
+        "checks": [
+            {
+              "path": "::API de Reviews::GET /api/reviews - status 200",
+              "id": "068730190634f0b236df143cf0bba8b2",
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/reviews - status 200"
+            },
+            {
+              "name": "GET /api/reviews - es array",
+              "path": "::API de Reviews::GET /api/reviews - es array",
+              "id": "85617ed7669c7f6df8eb33a85e60c486",
+              "passes": 895,
+              "fails": 0
+            },
+            {
+              "id": "1cab884e58dd37f726e0f28a31982a80",
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/reviews/1 - status 200 o 404",
+              "path": "::API de Reviews::GET /api/reviews/1 - status 200 o 404"
+            }
+          ]
+      },
+      {
+        "name": "APIs de Contenido",
+        "path": "::APIs de Contenido",
+        "id": "0012a00ebc391ea4fde62e475e7dac62",
+        "groups": [],
+        "checks": [
+            {
+              "name": "GET /api/logos - status 200",
+              "path": "::APIs de Contenido::GET /api/logos - status 200",
+              "id": "4cf0b74a75c43efb53b85c08feac309f",
+              "passes": 895,
+              "fails": 0
+            },
+            {
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/redes-sociales - status 200",
+              "path": "::APIs de Contenido::GET /api/redes-sociales - status 200",
+              "id": "fb8a82f7192de978c5811a2551b8465a"
+            },
+            {
+              "path": "::APIs de Contenido::GET /api/marcas - status 200",
+              "id": "447c918ba671eceb4104ff88ff7efb34",
+              "passes": 895,
+              "fails": 0,
+              "name": "GET /api/marcas - status 200"
+            },
+            {
+              "fails": 0,
+              "name": "GET /api/pie-pagina - status 200",
+              "path": "::APIs de Contenido::GET /api/pie-pagina - status 200",
+              "id": "3617814787583f8cc3a0a9c12f11e342",
+              "passes": 895
+            },
+            {
+              "fails": 0,
+              "name": "GET /api/informacion-footer - status 200",
+              "path": "::APIs de Contenido::GET /api/informacion-footer - status 200",
+              "id": "ffd52f36ae1c9696721fd57ea8d03d09",
+              "passes": 895
+            }
+          ]
+      }
+    ],
+    "checks": [],
+    "name": ""
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 212823.9524
+  }
+}
